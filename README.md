@@ -1,9 +1,11 @@
 # Crumb
 
-A little cooking game for two, in the browser.
+A little cooking game for two, in the browser. There are two of it:
 
-**Play: https://zionsap.github.io/crumb-kitchen/**
+**Made of cubes: https://zionsap.github.io/crumb-kitchen/**
 
-Two chefs share one kitchen and make 22 dishes from Bhutan, Malta and Italy and 9 drinks together, on two screens or on one keyboard.
+**Made of clay: https://zionsap.github.io/crumb-kitchen/clay/**
 
-This repository holds only the finished page: `index.html` is the game, `rooms/` its four kitchens, all made of clay. No server, no accounts, no tracking. Open source parts and their licences are listed in [LICENSES.txt](LICENSES.txt).
+Two chefs share one kitchen and make 22 dishes from Bhutan, Malta and Italy and 9 drinks together, on two screens or on one keyboard. To cook together, both players open the same one of the two.
+
+This repository holds only the finished pages: `index.html` is the whole game in cubes, the folder `clay` the whole game in clay. No server, no accounts, no tracking. Open source parts and their licences are listed in [LICENSES.txt](LICENSES.txt).
